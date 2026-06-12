@@ -1,5 +1,5 @@
 # software-engineering-journey
-My journey to becoming a software engineer before APU
+
 Hi! I’m starting my journey to become a software engineer before entering university.
 
 🚀 Goals
